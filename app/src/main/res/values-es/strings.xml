@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Lista de Compras</string>
+    <string name="add_item">Añadir artículo</string>
+    <string name="delete_item">Eliminar artículo</string>
+    <string name="change_language">Cambiar idioma</string>
+    <string name="settings">Configuración</string>
+    <string name="save_button">Guardar</string>
+
+    <!-- Formulário de Cadastro -->
+    <string name="product_name_hint">Nombre del producto</string>
+    <string name="quantity_hint">Cantidad</string>
+
+    <!-- Categorias -->
+    <string name="category_food">Alimentos</string>
+    <string name="category_cleaning">Limpieza</string>
+    <string name="category_hygiene">Higiene</string>
+
+    <string-array name="categories">
+        <item>@string/category_food</item>
+        <item>@string/category_cleaning</item>
+        <item>@string/category_hygiene</item>
+    </string-array>
+</resources>
